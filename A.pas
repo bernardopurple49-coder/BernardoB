@@ -1,0 +1,16 @@
+program Atividade1;
+var
+v: array [1..10] of integer;
+i,s: integer;
+begin
+  for i := 1 to 10 do
+  begin
+  write('fale um numero: ');
+  readln(v[i]);
+  if (v/2 mod 0 ) then
+  s := s+v[i];
+  end;
+ write('soma de todos os pares: ', soma);
+
+readkey;
+end.
