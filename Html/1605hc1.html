@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="1606hcss1.css">
+</head>
+<body>
+    <div class="D">
+    <label>
+    Nome:
+    </label>
+    <input class="N" type="text" id="name">
+    <br>
+    <label>Produto 1:</label>
+    <input class="N" type="number" id="P1">
+    <br>
+    <label>Produto 1:</label>
+    <input class="N" type="number" id="P2">
+    <br>
+    <label>Produto 1:</label>
+    <input class="N" type="number" id="P3">
+    <br>
+    <label>Produto 1:</label>
+    <input class="N" type="number" id="P4">
+    <br>
+    <button onclick="resposta()">
+        Calcular
+    </button><hr>
+    <div id="resultado"> </div>
+     <script>
+        function  resposta(){
+                var media,des,Soma
+                Soma = (parseFloat(P1)+parseFloat(P2)+parseFloat(P3)+parseFloat(P4)).toFixed(2)
+                resultado.textContent("Nome:"+name+"<br>")
+                resultado.textContent("Valor da compra"+Soma+"<br>")
+
+
+                if (Soma>=100) {
+                    des = (parseFloat(Soma)*0.90).toFixed(2)
+                    resultado.textContent("Voce ganhou um desconto de 10% valor total sua compra passou de "+ Soma + "para:" + des)
+                }
+                else if (Soma<100){resultado.textContent("Voce ganhou Brinde especial")}
+            
+        }
+
+
+
+
+     </script>
+    
+    
+
+
+    </div>
+</body>
+</html>

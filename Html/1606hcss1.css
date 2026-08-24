@@ -1,0 +1,34 @@
+.D{
+border: 2px solid black;
+border-radius: 11px;
+
+padding: 1px;
+margin-right: 10px;
+margin-left: 10px;
+float: left;
+width: 400px;
+height: 200px;
+}
+.N{
+
+
+    
+}
+
+
+
+body{
+justify-content: center;
+align-items: center;
+gap: 15px;
+}
+.Ia{
+src: url(pngtree-modern-blue-alloy-wheel-icon-vector-png-image_19306735.webp);    
+width: 90px;
+height: 80px;
+transition: 0.5s ;
+}
+.Ia:hover{
+transform: rotate(360deg);
+
+}
